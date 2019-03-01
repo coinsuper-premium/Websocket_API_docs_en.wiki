@@ -33,7 +33,7 @@ Update Log
 
 ```
 1. Base endpoint server name and port：
-   host:mqtt.coinsuper.com
+   host:api-mqtt.premium.coinsuper.com
    port:1883
    (When you dev with Javascript,you should use host:api-mqtt-premium.coinsuper.com,port:443,isSSL:true)
 2. Client Signature：
