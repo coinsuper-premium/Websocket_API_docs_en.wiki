@@ -35,7 +35,7 @@ Update Log
 1. Base endpoint server name and port：
    host:api-mqtt.premium.coinsuper.com
    port:1883
-   (When you dev with Javascript,you should use host:api-mqtt-premium.coinsuper.com,port:443,isSSL:true)
+   (When you dev with Javascript,you should use host:api-mqtt.premium.coinsuper.com,port:443,isSSL:true)
 2. Client Signature：
    Each message will have a unique signature. You must follow the rules below in order to obtain any data from this Websocket feed.
    Signature generation method：clientId = md5(access_key) + md5(email) + md5(topic)
@@ -53,9 +53,9 @@ Update Log
 
 ```
 1. Base endpoint server name and port：
-   host:apimqtt.coinsuper.com
+   host:api-mqtt.premium.coinsuper.com
    port:1883
-   (When you dev with Javascript,you should use host:api-mqtt-premium.coinsuper.com,port:443,isSSL:true)
+   (When you dev with Javascript,you should use host:api-mqtt.premium.coinsuper.com,port:443,isSSL:true)
 2. Client Signature：
    clientId = $access_key
    (1. “$access_key” is the access_key a user get after enabling API access; 2. One clientId can only be used for one link, which in turn connects to multiple topics. )
